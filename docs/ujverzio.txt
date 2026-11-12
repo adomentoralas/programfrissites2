@@ -1,6 +1,6 @@
-5.9.0 verzió
+5.9.1 verzió
 
 Újdonságok, javítások:
 
-- NAV pénztárgép adatok letöltésének javítása
+- Működési hibák javítása
 
