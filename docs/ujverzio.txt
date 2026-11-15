@@ -1,4 +1,4 @@
-5.9.1 verzió
+5.9.2 verzió
 
 Újdonságok, javítások:
 
